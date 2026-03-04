@@ -1,6 +1,7 @@
 // This file contains an enum representing different Linux distributions.
 
 // Enum representing different Linux distributions.
+#[derive(Debug)]
 pub enum Distro {
     Arch,
     Debian,
@@ -12,7 +13,7 @@ pub enum Distro {
 impl Distro {
     // Returns a new Distro with the default value (Unknown).
     fn new() -> Distro {
-        Distro::Unknown
+        unimplemented!()
     }
 
     // Returns the name of the given Distro.
@@ -23,5 +24,8 @@ impl Distro {
             Distro::Fedora => "Fedora",
             Distro::Unknown => "Unknown",
         }
+    }
+    fn check_distro() -> Distro {
+        unimplemented!()
     }
 }
